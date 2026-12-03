@@ -269,8 +269,31 @@
             <li class="list-group-item">Foto tipo carné</li>
             <li class="list-group-item">Xustificante de pago</li>
           </ul>
-        </div>
-      </div>
+          <div class="alert alert-warning text-center rounded-4" role="alert">
+            Aviso: todos os campos son obrigatorios
+          </div>
+  
+          <!-- Documentos (aquí va la opción A o B) -->
+          <div class="list-group text-center border border-secondary rounded-0">
+            <label class="list-group-item list-group-item-action text-secondary" for="doc-dni">
+              Copia do DNI
+            </label>
+            <input type="file" class="d-none" id="doc-dni" name="doc-dni" accept="image/*,.pdf">
+  
+            <label class="list-group-item list-group-item-action text-secondary" for="doc-foto">
+              Foto tipo carné
+            </label>
+            <input type="file" class="d-none" id="doc-foto" name="doc-foto" accept="image/*">
+  
+            <label class="list-group-item list-group-item-action text-secondary" for="doc-pago">
+              Xustificante de pago
+            </label>
+            <input type="file" class="d-none" id="doc-pago" name="doc-pago" accept="image/*,.pdf">
+          </div>
+  
+        </div>   <!-- cierra col-md-5 -->
+      </div>     <!-- cierra row -->
+    </main>
     </main>
 
     <!-- Footer -->
